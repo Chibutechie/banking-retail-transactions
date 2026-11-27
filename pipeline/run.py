@@ -22,6 +22,8 @@ from pipeline import downloader, loader, manifests, validator
 from pipeline.config import DBT_DIR, HF_REPO_ID, ensure_dirs, validate_env
 from pipeline.logger import logger
 
+import utils.transport
+import utils.session
 app = typer.Typer(add_completion=False)
 
 _OK = {"success", "pass"}
