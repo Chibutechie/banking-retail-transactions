@@ -1,6 +1,7 @@
 {
-  "recommendations": [
-    "ms-python.python",
-    "charliermarsh.ruff"
-  ]
+    "recommendations": [
+        "myml.vscode-markdown-plantuml-preview",
+        "esbenp.prettier-vscode",
+        "jebbs.plantuml"
+    ]
 }
